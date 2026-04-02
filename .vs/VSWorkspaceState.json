@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ClientManagement.API",
+    "\\ClientManagement.API\\Repositories",
+    "\\ClientManagement.API\\Services"
+  ],
+  "SelectedNode": "\\ClientManagement.API\\Repositories\\IClientRepository.cs",
+  "PreviewInSolutionExplorer": false
+}

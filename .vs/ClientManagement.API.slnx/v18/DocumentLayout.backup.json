@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\idocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\idocumentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\migrations\\20260318184809_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\migrations\\20260318184809_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\migrations\\20260315200153_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\migrations\\20260315200153_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|c:\\users\\pavan kumar\\source\\repos\\clientmanagement.api\\clientmanagement.api\\repositories\\idocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E60BC8E-D3AA-E676-036F-25A3D3A7C5A1}|ClientManagement.API\\ClientManagement.API.csproj|solutionrelative:clientmanagement.api\\repositories\\idocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260401185721_AddDocumentTable.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs",
+              "RelativeToolTip": "ClientManagement.API\\Migrations\\20260401185721_AddDocumentTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T18:57:22.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DocumentController.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\DocumentController.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Controllers\\DocumentController.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\DocumentController.cs",
+              "RelativeToolTip": "ClientManagement.API\\Controllers\\DocumentController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:40:46.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Models\\Document.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\Document.cs",
+              "RelativeToolTip": "ClientManagement.API\\Models\\Document.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:13:08.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DocumentService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\DocumentService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\DocumentService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\DocumentService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\DocumentService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:05:16.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "ClientManagement.API\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T19:39:18.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ClientManagement.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:21:23.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Program.cs",
+              "RelativeToolTip": "ClientManagement.API\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAADAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T19:34:40.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDocumentService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IDocumentService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\IDocumentService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IDocumentService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\IDocumentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:53:11.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IClientService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\IClientService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IClientService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\IClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T17:20:00.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDocumentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IDocumentRepository.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Repositories\\IDocumentRepository.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IDocumentRepository.cs",
+              "RelativeToolTip": "ClientManagement.API\\Repositories\\IDocumentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T10:26:33.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "ClientManagement.API\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:34:04.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "ClientManagement.API\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:31:58.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ClientManagement.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T18:55:01.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IUserService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:24:08.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\JwtService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:56:26.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "ClientManagement.API\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:40:37.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Repositories\\IClientRepository.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Repositories\\IClientRepository.cs",
+              "RelativeToolTip": "ClientManagement.API\\Repositories\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:30:41.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\UserService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\UserService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwDIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:28:12.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260318184809_AddUserTable.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260318184809_AddUserTable.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Migrations\\20260318184809_AddUserTable.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260318184809_AddUserTable.cs",
+              "RelativeToolTip": "ClientManagement.API\\Migrations\\20260318184809_AddUserTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T18:48:10.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ClientManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\appsettings.json",
+              "RelativeToolTip": "ClientManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T19:15:12.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Services\\IJwtService.cs",
+              "RelativeToolTip": "ClientManagement.API\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:53:12.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ClientManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T19:03:45.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\User.cs",
+              "RelativeToolTip": "ClientManagement.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:26:00.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260315200153_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260315200153_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Migrations\\20260315200153_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Migrations\\20260315200153_InitialCreate.cs",
+              "RelativeToolTip": "ClientManagement.API\\Migrations\\20260315200153_InitialCreate.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T20:02:11.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "ClientManagement.API\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\Pavan Kumar\\source\\repos\\ClientManagement.API\\ClientManagement.API\\Models\\Client.cs",
+              "RelativeToolTip": "ClientManagement.API\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T18:08:46.407Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
